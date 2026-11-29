@@ -1,0 +1,16 @@
+[
+  {
+    "id": 201,
+    "type": "serie",
+    "title": "Индийский океан и я",
+    "rating": 9.5,
+    "criticsRating": 8.4
+  },
+  {
+    "id": 101,
+    "type": "film",
+    "title": "Хосэ Каньон",
+    "rating": 9.4,
+    "criticsRating": 7.4
+  }
+]
