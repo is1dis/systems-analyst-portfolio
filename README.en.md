@@ -12,10 +12,4 @@ I’m looking for a junior systems analyst role. This portfolio brings together 
 | [Otium — catalog sorting](cases/otium/README.md) (in Russian) | A development ticket for five GET operations covering sorting, critics’ ratings, validation, and interactions across three services | REST API, JSON, UML sequence diagrams, Draw.io |
 | [Chatty 2.0 — requirements specification](cases/chatty/README.md) (in Russian) | Requirements for flashcards and learning videos, including use cases, business rules, and quality attributes | UML use cases, functional requirements, quality attributes |
 | [Nakarabine — data model](cases/nakarabine/README.md) (in Russian) | A logical e-commerce data model in third normal form and a data dictionary covering entities, keys, and constraints | ER diagrams, Crow’s Foot, normalization, data dictionary |
-| [Vita — Checkup feature backlog](cases/vita/README.md) (in Russian) | A user story map, the MVP scope, and data flows for referrals, room schedules, and lab results | User story mapping, Miro, context and logical DFDs, Draw.io |
-
-## Course exercises
-
-| Exercise | What I did | Methods and tools |
-| --- | --- | --- |
-| Vita — booking a medical appointment | Modeled the current and target appointment booking processes. | BPMN (AS-IS, TO-BE), Draw.io |
+| [Vita — checkups and appointment booking](cases/vita/README.md) (in Russian) | A user story map and data flows for the checkup feature, plus models of the current and target appointment booking processes | User story mapping, Miro, DFD, BPMN (AS-IS, TO-BE), Draw.io |
