@@ -13,5 +13,4 @@ I’m looking for a junior systems analyst role. This portfolio brings together 
 | [Chatty 2.0](cases/chatty/README.md) (in Russian) | A learning-video use case and its playback startup requirement | Use cases, requirements specification |
 | [Nakarabine](cases/nakarabine/README.md) (in Russian) | The data model for orders and their line items | ER modeling, Crow’s Foot, data dictionary |
 | [Vita](cases/vita/README.md) (in Russian) | How lab results reach patients through the app | Data flow diagrams, Draw.io |
-
-I also used Draw.io to model business processes in BPMN during the course.
+| Course exercise | Business process modeling | BPMN, Draw.io |
